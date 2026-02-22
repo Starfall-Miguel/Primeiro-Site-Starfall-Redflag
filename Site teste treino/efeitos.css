@@ -1,0 +1,147 @@
+#titulo-principal {
+    /* Estilos básicos do título */
+    font-size: 2.5rem;
+    color: #ffffff; /* Mudado para branco */
+    text-align: center;
+    padding: 20px;
+    transition: all 1s ease;
+    transform: rotate(0deg) scale(0.8);
+    animation: girarAparecer 2s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+    
+    /* Efeito de brilho (glow) roxo/azulado */
+    text-shadow: 
+        0 0 5px rgba(147, 112, 219, 0.8),    /* Sombra roxa média */
+        0 0 10px rgba(138, 43, 226, 0.6),    /* MediumPurple */
+        0 0 15px rgba(123, 104, 238, 0.4),   /* BlueViolet */
+        0 0 20px rgba(106, 90, 205, 0.3),    /* SlateBlue */
+        0 0 25px rgba(72, 61, 139, 0.2);     /* DarkSlateBlue */
+    
+    /* Se quiser um efeito mais suave de brilho, pode usar esta versão mais sutil: */
+    /* text-shadow: 0 0 10px rgba(255, 255, 255, 0.7),
+                   0 0 20px rgba(186, 85, 211, 0.5),
+                   0 0 30px rgba(147, 112, 219, 0.3); */
+    
+    /* Se quiser que o brilho também pulse (animação), adicione: */
+    /* animation: glowPulse 3s ease-in-out infinite alternate; */
+}
+
+/* Para garantir que o fundo do body seja roxo escuro, adicione: */
+body {
+    background-color: #1a0a2a; /* Roxo escuro intenso */
+    /* Ou outras opções de roxo escuro: */
+    /* background-color: #2d003d; */
+    /* background-color: #0f0b1a; */
+    /* background-color: #1a052e; */
+}
+
+/* (OPCIONAL) Se quiser adicionar uma animação de pulso para o brilho: */
+@keyframes glowPulse {
+    0% {
+        text-shadow: 0 0 5px rgba(147, 112, 219, 0.8),
+                     0 0 10px rgba(138, 43, 226, 0.6),
+                     0 0 15px rgba(123, 104, 238, 0.4);
+    }
+    100% {
+        text-shadow: 0 0 10px rgba(147, 112, 219, 1),
+                     0 0 20px rgba(138, 43, 226, 0.8),
+                     0 0 30px rgba(123, 104, 238, 0.6),
+                     0 0 40px rgba(106, 90, 205, 0.4);
+    }
+}
+
+/* Se quiser usar a animação de pulso, adicione ao #titulo-principal: */
+/*
+#titulo-principal {
+    animation: girarAparecer 2s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards,
+               glowPulse 3s ease-in-out infinite alternate;
+}
+*/
+#imagem-perfil {
+
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    opacity: 0;
+    transform: rotate(0deg) scale(0.8);
+    animation: girarAparecer 2s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+@keyframes girarAparecer {
+    0% {
+        opacity: 0;
+        transform: rotate(0deg) scale(0.5);
+    }
+    70% {
+        opacity: 0.7;
+        transform: rotate(360deg) scale(1.05);
+    }
+    100% {
+        opacity: 1;
+        transform: rotate(360deg) scale(1);
+    }
+}
+#imagem-perfil2 {
+
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    opacity: 0;
+    transform: rotate(0deg) scale(0.8);
+    animation: girarAparecer 2s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+@keyframes girarAparecer {
+    0% {
+        opacity: 0;
+        transform: rotate(0deg) scale(0.5);
+    }
+    70% {
+        opacity: 0.7;
+        transform: rotate(360deg) scale(1.05);
+    }
+    100% {
+        opacity: 1;
+        transform: rotate(360deg) scale(1);
+    }
+}
+/* so funciona com ponto nesse cenario pq são varios IDs em vez de um */
+#texto-base {
+    font-size: 1.2rem;
+    color: #ffffff;
+    text-align: left;
+    padding: 10px 20px;
+    margin: 10px 0 30px 0;
+    transform: rotate(0deg) scale(0.8);
+    animation: girarAparecer 2s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+    
+    /* Efeito de brilho branco */
+    text-shadow: 
+        0 0 5px rgba(255, 255, 255, 0.7),
+        0 0 10px rgba(255, 255, 255, 0.5);
+    
+    /* Melhor legibilidade */
+    font-weight: 500;
+    line-height: 1.5;
+}
+#texto-base2 {
+    font-size: 1.2rem;
+    color: #ffffff;
+    text-align: left;
+    padding: 10px 20px;
+    margin: 10px 0 30px 0;
+    transform: rotate(0deg) scale(0.8);
+    animation: girarAparecer 2s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+    
+    /* Efeito de brilho branco */
+    text-shadow: 
+        0 0 5px rgba(255, 255, 255, 0.7),
+        0 0 10px rgba(255, 255, 255, 0.5);
+    
+    /* Melhor legibilidade */
+    font-weight: 500;
+    line-height: 1.5;
+}

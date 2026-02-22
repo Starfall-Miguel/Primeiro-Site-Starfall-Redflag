@@ -1,0 +1,108 @@
+/* Container para o subtítulo na direita */
+.subtitulo-container {
+    position: absolute;
+    top: 120px; /* Ajuste conforme a altura do seu título */
+    right: 20px;
+    text-align: right;
+    max-width: 300px;
+    z-index: 10;
+    
+}
+
+/* O subtítulo principal */
+.subtitulo-direita {
+    font-size: 1.5rem;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+    
+    /* Efeito de brilho branco */
+    text-shadow: 
+        0 0 5px rgba(255, 255, 255, 0.7),
+        0 0 10px rgba(255, 255, 255, 0.5),
+        0 0 15px rgba(255, 255, 255, 0.3);
+    
+    /* Para destacar mais */
+    font-weight: 600;
+    letter-spacing: 1px;
+    
+    /* Animação suave de entrada */
+    opacity: 0;
+    transform: translateX(20px);
+    animation: aparecerDireita 1.5s ease 0.5s forwards;
+}
+
+/* A descrição abaixo do subtítulo */
+.subtitulo-descricao {
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.8);
+    margin: 5px 0 0 0;
+    padding: 0;
+    
+    /* Efeito de brilho mais suave */
+    text-shadow: 
+        0 0 3px rgba(255, 255, 255, 0.5),
+        0 0 5px rgba(255, 255, 255, 0.3);
+    
+    /* Animação suave */
+    opacity: 0;
+    transform: translateX(20px);
+    animation: aparecerDireita 1.5s ease 0.8s forwards;
+}
+
+/* Animação para o texto aparecer vindo da direita */
+@keyframes aparecerDireita {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Ajuste para telas menores */
+@media (max-width: 768px) {
+    .subtitulo-container {
+        position: relative;
+        top: 0;
+        right: 0;
+        text-align: center;
+        max-width: 100%;
+        margin-top: 20px;
+        pointer-events: auto; /* Permite clicar nos links */
+    }
+    
+    .subtitulo-direita, 
+    .subtitulo-descricao {
+        animation: none;
+        opacity: 1;
+        transform: none;
+    }
+}
+/* Troquei o . por # para combinar com o ID do HTML */
+#link-starfall {
+    display: block;
+    margin-top: 10px;
+    font-size: 1rem;
+    color: #00aced; 
+    text-decoration: none;
+    
+    /* Garante que ele comece invisível para a animação funcionar */
+    opacity: 0;
+    transform: translateX(20px);
+    
+    /* Nome da animação, duração, timing, delay e 'forwards' para manter o estado final */
+    animation: aparecerDireita 1.5s ease 0.8s forwards;
+    
+    text-shadow: 
+        0 0 5px rgba(0, 172, 237, 0.7),
+        0 0 10px rgba(0, 172, 237, 0.5);
+}
+
+/* Adicione também no @media para telas menores para o link aparecer no celular */
+@media (max-width: 768px) {
+    /* ... seu código anterior ... */
+    #link-starfall {
+        animation: none;
+        opacity: 1;
+        transform: none;
+    }
+}/* Container para o subtítulo na direita */

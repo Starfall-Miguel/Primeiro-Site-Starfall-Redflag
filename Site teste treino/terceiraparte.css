@@ -1,0 +1,87 @@
+/* --- LAYOUT GERAL (Isso organiza as colunas) --- */
+.container-principal {
+    display: flex;           /* Ativa o modo flexível */
+    flex-direction: row;     /* Coloca os itens em linha (lado a lado) */
+    align-items: flex-start; /* Alinha tudo no topo */
+    max-width: 1200px;       /* Largura máxima da página */
+    margin: 0 auto;          /* Centraliza o container na tela */
+    padding-top: 20px;
+}
+
+/* --- BARRA LATERAL (Onde estão os perfis) --- */
+.barra-lateral {
+    width: 250px;           /* Largura fixa para a coluna dos perfis */
+    padding: 10px;
+    flex-shrink: 0;         /* Garante que a barra não encolha */
+}
+
+/* --- ESTILO DO BLOG (Anos 2000) --- */
+.blog-container {
+    flex-grow: 1;              /* O blog ocupa o espaço restante */
+    max-width: 600px;          /* Limita a largura para ficar bonito */
+    margin: 0 auto;            /* Centraliza o blog no espaço dele */
+    
+    /* Visual Retrô */
+    background-color: rgba(0, 0, 0, 0.8); 
+    border: 4px ridge #9933ff; 
+    padding: 20px;             
+    font-family: "Courier New", Courier, monospace; 
+    color: #e0e0e0;
+    z-index: 1;
+}
+
+/* Responsividade: No celular, volta a ficar um embaixo do outro */
+@media (max-width: 768px) {
+    .container-principal {
+        flex-direction: column;
+        align-items: center;
+    }
+    .barra-lateral {
+        width: 100%;
+        text-align: center;
+    }
+    .blog-container {
+        width: 90%;
+        margin-top: 20px;
+    }
+}
+
+/* --- Estilos internos do Blog (Posts) --- */
+.blog-post {
+    background-color: #1a0529;
+    border: 1px solid #5e28a8;
+    margin-bottom: 25px;
+    padding: 15px;
+    box-shadow: 5px 5px 0px #000; /* Sombra dura estilo retrô */
+}
+
+.post-header {
+    border-bottom: 2px dashed #5e28a8;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+
+.post-title {
+    margin: 5px 0 0 0;
+    color: #00ff00; /* Verde Hacker */
+    font-size: 1.4rem;
+    text-transform: uppercase;
+}
+
+.post-date {
+    font-size: 0.75rem;
+    color: #cc99ff;
+}
+
+.post-content p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.post-footer {
+    font-size: 0.8rem;
+    color: #00aced;
+    border-top: 1px dotted #5e28a8;
+    padding-top: 5px;
+    text-align: right;
+}
